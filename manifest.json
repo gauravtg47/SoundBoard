@@ -1,16 +1,87 @@
 {
-  "schema_version": 1, 
-  "version": "1.0.0",
-  "updated_at": "2026-11-28",
-
-  "sounds":[
-      {
-        "id":0,
-        "title":"",
-        "file-name": "",
-        "category":[]
-      },
-  ]
-  
+    "scchema_version": 1,
+    "version": "1.0.0",
+    "sounds": [
+        {
+            "id": "SND001",
+            "title": "200 me bik jayega",
+            "filename": "200 me bik jayega.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND002",
+            "title": "apnadukh",
+            "filename": "apnadukh.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND003",
+            "title": "aree nhi",
+            "filename": "aree nhi.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND004",
+            "title": "baccho ke hath me phone",
+            "filename": "baccho ke hath me phone.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND005",
+            "title": "bina bakchodi ke",
+            "filename": "bina bakchodi ke.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND006",
+            "title": "choos le mera",
+            "filename": "choos le mera.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND007",
+            "title": "company bana di",
+            "filename": "company bana di.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND008",
+            "title": "gand fatt gayi",
+            "filename": "gand fatt gayi.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND009",
+            "title": "lund",
+            "filename": "lund.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND010",
+            "title": "najar na lage bsdk",
+            "filename": "najar na lage bsdk.mp3",
+            "tags": [
+                "Carry"
+            ]
+        }
+    ],
+    "updated_at": "2026-11-28T12:42:00.713318+00:00"
 }
-
