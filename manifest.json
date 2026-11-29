@@ -28,6 +28,22 @@
         },
         {
             "id": "SND004",
+            "title": "aunty 1",
+            "filename": "aunty-1.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND005",
+            "title": "baadme",
+            "filename": "baadme.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND006",
             "title": "baccho ke hath me phone",
             "filename": "baccho ke hath me phone.mp3",
             "tags": [
@@ -35,7 +51,15 @@
             ]
         },
         {
-            "id": "SND005",
+            "id": "SND007",
+            "title": "badhnahi 1",
+            "filename": "badhnahi-1.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND008",
             "title": "bina bakchodi ke",
             "filename": "bina bakchodi ke.mp3",
             "tags": [
@@ -43,7 +67,23 @@
             ]
         },
         {
-            "id": "SND006",
+            "id": "SND009",
+            "title": "chars",
+            "filename": "chars.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND010",
+            "title": "cheda",
+            "filename": "cheda.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND011",
             "title": "choos le mera",
             "filename": "choos le mera.mp3",
             "tags": [
@@ -51,7 +91,7 @@
             ]
         },
         {
-            "id": "SND007",
+            "id": "SND012",
             "title": "company bana di",
             "filename": "company bana di.mp3",
             "tags": [
@@ -59,7 +99,23 @@
             ]
         },
         {
-            "id": "SND008",
+            "id": "SND013",
+            "title": "earphones",
+            "filename": "earphones.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND014",
+            "title": "ekno",
+            "filename": "ekno.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND015",
             "title": "gand fatt gayi",
             "filename": "gand fatt gayi.mp3",
             "tags": [
@@ -67,7 +123,15 @@
             ]
         },
         {
-            "id": "SND009",
+            "id": "SND016",
+            "title": "idc",
+            "filename": "idc.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND017",
             "title": "lund",
             "filename": "lund.mp3",
             "tags": [
@@ -75,13 +139,813 @@
             ]
         },
         {
-            "id": "SND010",
+            "id": "SND018",
+            "title": "marao",
+            "filename": "marao.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND019",
             "title": "najar na lage bsdk",
             "filename": "najar na lage bsdk.mp3",
             "tags": [
                 "Carry"
             ]
+        },
+        {
+            "id": "SND020",
+            "title": "nokri",
+            "filename": "nokri.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND021",
+            "title": "ohooo",
+            "filename": "ohooo.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND022",
+            "title": "paisabc",
+            "filename": "paisabc.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND023",
+            "title": "prani",
+            "filename": "prani.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND024",
+            "title": "rupali",
+            "filename": "rupali.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND025",
+            "title": "suprabhat bsdkwalo",
+            "filename": "suprabhat-bsdkwalo.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND026",
+            "title": "tejj",
+            "filename": "tejj.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND027",
+            "title": "yaha se bhaago",
+            "filename": "yaha-se-bhaago.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND028",
+            "title": "ye backhodi me 4 ghante",
+            "filename": "ye-backhodi-me-4-ghante.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND029",
+            "title": "ye kya hai",
+            "filename": "ye-kya-hai.mp3",
+            "tags": [
+                "Carry"
+            ]
+        },
+        {
+            "id": "SND030",
+            "title": "ale le le",
+            "filename": "ale-le-le.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND031",
+            "title": "chodu cid",
+            "filename": "chodu-cid.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND032",
+            "title": "cid 120 watt",
+            "filename": "cid-120-watt.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND033",
+            "title": "cid acp mc",
+            "filename": "cid-acp-mc.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND034",
+            "title": "cid acp pradhuman fasi",
+            "filename": "cid-acp-pradhuman-fasi.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND035",
+            "title": "cid bakchodi mat kar",
+            "filename": "cid-bakchodi-mat-kar.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND036",
+            "title": "cid ke bakchodi",
+            "filename": "cid-ke-bakchodi.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND037",
+            "title": "cid le mdc",
+            "filename": "cid-le-mdc.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND038",
+            "title": "cid teri ma ki chut",
+            "filename": "cid-teri-ma-ki-chut.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND039",
+            "title": "cid yeh kya back rahe ho mcd",
+            "filename": "cid-yeh-kya-back-rahe-ho-mcd.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND040",
+            "title": "ek gand pe repta mara n sarak pe hagta firega",
+            "filename": "ek-gand-pe-repta-mara-n-sarak-pe-hagta-firega.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND041",
+            "title": "ek jhaat bhar ka aadmi",
+            "filename": "ek-jhaat-bhar-ka-aadmi.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND042",
+            "title": "kya cheda bhosdi",
+            "filename": "kya-cheda-bhosdi.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND043",
+            "title": "kyu re madarchod cid",
+            "filename": "kyu-re-madarchod-cid.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND044",
+            "title": "masti dekho bc cid dubbing",
+            "filename": "masti-dekho-bc-cid-dubbing.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND045",
+            "title": "phir teri maiya chodta hu cid",
+            "filename": "phir-teri-maiya-chodta-hu-cid.mp3",
+            "tags": [
+                "Cid", "18+"
+            ]
+        },
+        {
+            "id": "SND046",
+            "title": "abhi maza ayagga",
+            "filename": "abhi-maza-ayagga.mp3",
+            "tags": [
+                "hera pheri"
+            ]
+        },
+        {
+            "id": "SND047",
+            "title": "khopdi tor salay ka",
+            "filename": "khopdi-tor-salay-ka.mp3",
+            "tags": [
+                "hera pheri", "babu bhaiya"
+            ]
+        },
+        {
+            "id": "SND048",
+            "title": "jaihind dosto hindustani bhau",
+            "filename": "jaihind-dosto-hindustani-bhau.mp3",
+            "tags": [
+                "hindustaani_bhau"
+            ]
+        },
+        {
+            "id": "SND049",
+            "title": "nakal lomde",
+            "filename": "nakal-lomde.mp3",
+            "tags": [
+                "hindustaani_bhau"
+            ]
+        },
+        {
+            "id": "SND050",
+            "title": "ruko jaraa",
+            "filename": "ruko-jaraa.mp3",
+            "tags": [
+                "hindustaani_bhau"
+            ]
+        },
+        {
+            "id": "SND051",
+            "title": "sochna pdta hai re hindustani bhau",
+            "filename": "sochna-pdta-hai-re-hindustani-bhau.mp3",
+            "tags": [
+                "hindustaani_bhau"
+            ]
+        },
+        {
+            "id": "SND052",
+            "title": "wicket laugh",
+            "filename": "wicket-laugh.mp3",
+            "tags": [
+                "laugh"
+            ]
+        },
+        {
+            "id": "SND053",
+            "title": "cringe sus anime girl",
+            "filename": "cringe-sus-anime-girl.mp3",
+            "tags": [
+                "moaning"
+            ]
+        },
+        {
+            "id": "SND054",
+            "title": "is sajjan ko kya takleef hai bhai",
+            "filename": "is-sajjan-ko-kya-takleef-hai-bhai.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND055",
+            "title": "lavden bhojyam",
+            "filename": "lavden-bhojyam.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND056",
+            "title": "modi ji aura",
+            "filename": "modi-ji-aura.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND057",
+            "title": "modi ji bhojyam",
+            "filename": "modi-ji-bhojyam.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND058",
+            "title": "modi ji bkl",
+            "filename": "modi-ji-bkl.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND059",
+            "title": "modi ji rona band kijiye",
+            "filename": "modi-ji-rona-band-kijiye.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND060",
+            "title": "modi ji wah",
+            "filename": "modi-ji-wah.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND061",
+            "title": "modi modi modi modi kids",
+            "filename": "modi-modi-modi-modi-kids.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND062",
+            "title": "modi sab changasi",
+            "filename": "modi-sab-changasi.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND063",
+            "title": "modiji ne accha kiya hai",
+            "filename": "modiji-ne-accha-kiya-hai.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND064",
+            "title": "modis oh my god",
+            "filename": "modis-oh-my-god.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND065",
+            "title": "teesry main sar pe chothy main modi ke ghar pe",
+            "filename": "teesry-main-sar-pe-chothy-main-modi-ke-ghar-pe.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND066",
+            "title": "tejaswi modi",
+            "filename": "tejaswi-modi.mp3",
+            "tags": [
+                "political", "modi ji"
+            ]
+        },
+        {
+            "id": "SND068",
+            "title": "ab tu gaya beta ab dekh tu puneet",
+            "filename": "ab-tu-gaya-beta-ab-dekh-tu-puneet.mp3",
+            "tags": [
+                "puneet"
+            ]
+        },
+        {
+            "id": "SND069",
+            "title": "accha thik hai samjhgya puneet superstar",
+            "filename": "accha-thik-hai-samjhgya-puneet-superstar.mp3",
+            "tags": [
+                "puneet"
+            ]
+        },
+        {
+            "id": "SND070",
+            "title": "chaar muthi",
+            "filename": "chaar-muthi.mp3",
+            "tags": [
+                "song", "18+"
+            ]
+        },
+        {
+            "id": "SND071",
+            "title": "a few moments later sponge bob sfx fun",
+            "filename": "a-few-moments-later-sponge-bob-sfx-fun.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND072",
+            "title": "aayein meme",
+            "filename": "aayein-meme.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND073",
+            "title": "acha ji aisa hai kya",
+            "filename": "acha-ji-aisa-hai-kya.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND074",
+            "title": "aisa mat karo meri jaan",
+            "filename": "aisa-mat-karo-meri-jaan.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND075",
+            "title": "aji mangal",
+            "filename": "aji-mangal.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND076",
+            "title": "america kya kehta tha",
+            "filename": "america-kya-kehta-tha.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND077",
+            "title": "are baap re yaad aya",
+            "filename": "are-baap-re-yaad-aya.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND078",
+            "title": "baigan",
+            "filename": "baigan.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND079",
+            "title": "beta rok re meme",
+            "filename": "beta-rok-re-meme.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND080",
+            "title": "bhag arjun",
+            "filename": "bhag-arjun.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND081",
+            "title": "cat laugh meme 1",
+            "filename": "cat-laugh-meme-1.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND082",
+            "title": "chacha phone call",
+            "filename": "chacha-phone-call.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND083",
+            "title": "chaliye shuru karte hai",
+            "filename": "chaliye-shuru-karte-hai.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND084",
+            "title": "chalo",
+            "filename": "chalo.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND085",
+            "title": "chicken on tree screaming",
+            "filename": "chicken-on-tree-screaming.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND086",
+            "title": "chicken tree scream",
+            "filename": "chicken-tree-scream.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND087",
+            "title": "depression indian",
+            "filename": "depression-indian.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND088",
+            "title": "dexter meme",
+            "filename": "dexter-meme.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND089",
+            "title": "fat gai",
+            "filename": "fat-gai.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND090",
+            "title": "gay",
+            "filename": "gay.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND091",
+            "title": "gopgopgop",
+            "filename": "gopgopgop.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND092",
+            "title": "hatt thari behen ki",
+            "filename": "hatt-thari-behen-ki.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND093",
+            "title": "hey prabhu hey hari ram krishna jagganath",
+            "filename": "hey-prabhu-hey-hari-ram-krishna-jagganath.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND094",
+            "title": "hub intro sound",
+            "filename": "hub-intro-sound.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND095",
+            "title": "huss huss huss",
+            "filename": "huss-huss-huss.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND096",
+            "title": "jo gareeb hove naa",
+            "filename": "jo-gareeb-hove-naa.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND097",
+            "title": "koun hai re",
+            "filename": "koun-hai-re.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND098",
+            "title": "kuchu puchu tum kaha ho",
+            "filename": "kuchu-puchu-tum-kaha-ho.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND099",
+            "title": "laughing dog meme",
+            "filename": "laughing-dog-meme.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND100",
+            "title": "le beta",
+            "filename": "le-beta.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND101",
+            "title": "lekin ye sala",
+            "filename": "lekin-ye-sala.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND102",
+            "title": "ma ka bhosda aag",
+            "filename": "ma-ka-bhosda-aag.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND103",
+            "title": "mai gali",
+            "filename": "mai-gali.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND104",
+            "title": "man screaming aaaah",
+            "filename": "man-screaming-aaaah.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND105",
+            "title": "matlab wo alag hi level ka banda tha",
+            "filename": "matlab-wo-alag-hi-level-ka-banda-tha.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND106",
+            "title": "mistri man jao",
+            "filename": "mistri-man-jao.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND107",
+            "title": "mujhe apne ghar jana hai",
+            "filename": "mujhe-apne-ghar-jana-hai.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND108",
+            "title": "nahi nahi saluke yaha kuchh to gadbad hai",
+            "filename": "nahi-nahi-saluke-yaha-kuchh-to-gadbad-hai.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND109",
+            "title": "raja gujjar",
+            "filename": "raja-gujjar.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND110",
+            "title": "rom rom bhaiyo",
+            "filename": "rom-rom-bhaiyo.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND111",
+            "title": "sheru bhai",
+            "filename": "sheru-bhai.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND112",
+            "title": "spongebob fail",
+            "filename": "spongebob-fail.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND113",
+            "title": "tadban tadban",
+            "filename": "tadban-tadban.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND114",
+            "title": "tehelka omlette",
+            "filename": "tehelka-omlette.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND115",
+            "title": "teri maa ka bosda fat jaga",
+            "filename": "teri-maa-ka-bosda-fat-jaga.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND116",
+            "title": "tmkc mahavirwa wala",
+            "filename": "tmkc-mahavirwa-wala.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND117",
+            "title": "tmpgj3wv0ae",
+            "filename": "tmpgj3wv0ae.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND118",
+            "title": "tum dum tedau",
+            "filename": "tum-dum-tedau.mp3",
+            "tags": [
+                "viral_meme"
+            ]
+        },
+        {
+            "id": "SND119",
+            "title": "wow kya ladka hai very handsome boy",
+            "filename": "wow-kya-ladka-hai-very-handsome-boy.mp3",
+            "tags": [
+                "viral_meme"
+            ]
         }
     ],
-    "updated_at": "2026-11-28T12:42:00.713318+00:00"
+    "updated_at": "2026-11-29T16:18:13.234386+00:00"
 }
